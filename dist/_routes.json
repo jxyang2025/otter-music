@@ -1,1 +1,19 @@
-{"include":["/*"],"version":1,"exclude":[]}
+{
+  "version": 1,
+  "include": [
+    "/health",
+    "/auth",
+    "/auth/*",
+    "/proxy",
+    "/proxy/*",
+    "/update",
+    "/update/*",
+    "/music-api",
+    "/music-api/*",
+    "/sync",
+    "/sync/*",
+    "/podcast-api",
+    "/podcast-api/*"
+  ],
+  "exclude": []
+}
